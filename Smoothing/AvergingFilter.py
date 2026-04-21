@@ -1,0 +1,14 @@
+# https://opencv24-python-tutorials.readthedocs.io/en/latest/py_tutorials/py_imgproc/py_filtering/py_filtering.html
+import cv2
+import numpy as np
+from matplotlib import pyplot as plt
+
+img = cv2.imread('inp1.tif')
+
+blur = cv2.blur(img,(5,5))
+
+plt.subplot(121),plt.imshow(img),plt.title('Original')
+plt.xticks([]), plt.yticks([])
+plt.subplot(122),plt.imshow(blur),plt.title('Average Blurred')
+plt.xticks([]), plt.yticks([])
+plt.show()
